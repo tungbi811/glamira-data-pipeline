@@ -1,0 +1,10 @@
+venv/
+*.log
+*.bin
+*.csv
+*.jsonl
+data/raw/
+data/processed/
+__pycache__/
+*.pyc
+.env
